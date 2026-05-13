@@ -12,7 +12,7 @@ Repository: [github.com/pgala3183/GRUB](https://github.com/pgala3183/GRUB)
 
 Collect name, phone, email (for confirmations), and party size before the menu.
 
-![GRUB party details screen — YOUR TABLE form with host illustration and Continue to Menu](docs/screenshots/customer-details.png)
+![GRUB party details — YOUR TABLE with emblem, guest stepper, and Continue to Menu](docs/screenshots/customer-details.png)
 
 ### Voice order
 
@@ -30,7 +30,7 @@ With the backend running, the root URL lists core routes and a sample `curl` for
 
 After **Place order**, customers can receive an HTML confirmation when SMTP is configured (`backend/.env.example`).
 
-![Gmail showing GRUB order confirmation email with line items and totals](docs/screenshots/email-confirmation.png)
+![GRUB styled order confirmation email — header, line items, totals, and receipt id](docs/screenshots/email-confirmation.png)
 
 ---
 
