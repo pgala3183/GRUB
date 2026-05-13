@@ -1,0 +1,23 @@
+# Secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local order history (may contain customer emails / orders)
+backend/data/order_history.json
+
+# Expo / RN
+frontend/.expo/
+dist/
+web-build/
+*.tsbuildinfo
